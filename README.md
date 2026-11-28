@@ -34,6 +34,7 @@
 
 [![DeepSeek](https://img.shields.io/badge/DeepSeek-5786FE?style=for-the-badge&logo=deepseek&logoColor=white)](https://www.deepseek.com/)
 [![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white)](https://claude.ai/)
+[![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)](https://gemini.google.com/)
 [![Qwen](https://img.shields.io/badge/Qwen-6950EF?style=for-the-badge&logo=qwen&logoColor=white)](https://tongyi.aliyun.com/)
 [![ChatGPT](https://img.shields.io/badge/ChatGPT-10A37F?style=for-the-badge&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADgAAAA3CAYAAABZ0InLAAABt0lEQVR42u2auxKEMAhF+f/ftbCwYBtLHwTOxWRmM2O1uvEYwgWCubsJrrth3VcX2Gew3VDtoKWHj+MgAH1WwNux77tqtX0GwKlMmoTr3LeuBFSCkduhHbC6Gqnn1XAK7zkH4Gk6KmkI/5/iq3VpXui/aTmowoWdR9SiyP3jCm18Ar2IpMKADgF2BOeP91UmrQJS4o4AXv2WBYwCZO+7Bnxw6wYCKvZ1eAVHJ8yuPB3FpAENACSD5+UBs9oXAsy45Kq0KFe0F/AUZFW8+gqY1a62JDhgurdzLwFYMNmlADPRkd2V/mYGHArbKk4mIuZEfldK1yo6SJf4iPezPyBUlvgS0AhARf1FDhhNmWhQJO+LmGjVGxJuvQWQOKF9e+nMHi7LhGJvkTliSehVXnJ5QEJOCC/qT8H2SCmOKhhlYtmUhmdL4oraSwYwnNGb68O2jB6WK2vEOSAVshGApcOXoRcEKmTyE96K9imOpFPWMXpCq+6Mwj+4ul2kXFr8AnAIctu2KljpQ6tbI1UxLd7phI2gd6Uaj4x0EB0lDDmgMlSTdAyr+1XIMUVL8xQ9ot2AXXXV5QCROX8miR59AZyGfgAAAABJRU5ErkJggg==)](https://chat.openai.com/)
 [![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)](https://huggingface.co/)
