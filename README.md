@@ -29,6 +29,8 @@
 [![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css&logoColor=white)](https://developer.mozilla.org/docs/Web/CSS)
 [![SQL](https://img.shields.io/badge/SQL-003B57?style=for-the-badge&logo=sqlite&logoColor=white)](https://en.wikipedia.org/wiki/SQL)
 [![Lean 4](https://img.shields.io/badge/Lean_4-0D47A1?style=for-the-badge&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADwAAAAXCAYAAABXlyyHAAABgklEQVR42mP4//8/BxA7MZAAgOrtgLiNRBzFQAUANGcSpQbwAnEDiXoYgZiZBMwCxK+p4Fnd/xAgSlcPk2mPARBzUmjGW6iH/w8FDwsA8TkK9INSlRXMs0DqxFDwcB4F+jdAaZiHk4HYdFB7GEp7kKn/ELKH0dmD2cOvyNCrAcSsWDzMT7KnB8DDikBcSmphhStWgVwfIK4YtB6Gso+TWFjZ40vGQKF9oOpvMHtYnQR9t9D4/3GouzloPUyivglEetgbiD0HrYeB/ANAXE8AH8Zizn88dtyhmYehLSdisSkWDy8gwo5ZpHiYqKpqAGMYZK8UHvWyQMxNhoeVgHjRoMzDQLGneNS/ICsGIWqWgvw1GD0ciEe9L7kexqtuoEtpoPgPLGJzyc6jqPX3kcHo4Q1YxK5Q6mGo2jODsh5GHsUAsk1w5j8yOgwY6geJh1chsf9RVO1g1/N90LW0gPKOxIytkelhQyDOGmwevg/ED2jhYRR9g8jD0cSMbFIyngXqYAAAMOvnWJEKyQQAAAAASUVORK5CYII=)](https://lean-lang.org/)
+[![Blender](https://img.shields.io/badge/Blender-E87D0D?style=for-the-badge&logo=blender&logoColor=white)](https://www.blender.org/)
+[![WebGL](https://img.shields.io/badge/WebGL-990000?style=for-the-badge&logo=webgl&logoColor=white)](https://www.khronos.org/webgl/)
 
 ## AI
 
@@ -38,6 +40,7 @@
 [![Qwen](https://img.shields.io/badge/Qwen-6950EF?style=for-the-badge&logo=qwen&logoColor=white)](https://tongyi.aliyun.com/)
 [![ChatGPT](https://img.shields.io/badge/ChatGPT-10A37F?style=for-the-badge&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADgAAAA3CAYAAABZ0InLAAABt0lEQVR42u2auxKEMAhF+f/ftbCwYBtLHwTOxWRmM2O1uvEYwgWCubsJrrth3VcX2Gew3VDtoKWHj+MgAH1WwNux77tqtX0GwKlMmoTr3LeuBFSCkduhHbC6Gqnn1XAK7zkH4Gk6KmkI/5/iq3VpXui/aTmowoWdR9SiyP3jCm18Ar2IpMKADgF2BOeP91UmrQJS4o4AXv2WBYwCZO+7Bnxw6wYCKvZ1eAVHJ8yuPB3FpAENACSD5+UBs9oXAsy45Kq0KFe0F/AUZFW8+gqY1a62JDhgurdzLwFYMNmlADPRkd2V/mYGHArbKk4mIuZEfldK1yo6SJf4iPezPyBUlvgS0AhARf1FDhhNmWhQJO+LmGjVGxJuvQWQOKF9e+nMHi7LhGJvkTliSehVXnJ5QEJOCC/qT8H2SCmOKhhlYtmUhmdL4oraSwYwnNGb68O2jB6WK2vEOSAVshGApcOXoRcEKmTyE96K9imOpFPWMXpCq+6Mwj+4ul2kXFr8AnAIctu2KljpQ6tbI1UxLd7phI2gd6Uaj4x0EB0lDDmgMlSTdAyr+1XIMUVL8xQ9ot2AXXXV5QCROX8miR59AZyGfgAAAABJRU5ErkJggg==)](https://chat.openai.com/)
 [![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)](https://huggingface.co/)
+[![llama.cpp](https://img.shields.io/badge/llama.cpp-333333?style=for-the-badge)](https://github.com/ggerganov/llama.cpp)
 
 ## 项目
 
