@@ -7,7 +7,7 @@
 - JavaScript: SVG with embedded icon
 - TypeScript: SVG with embedded icon
 - SQL: SVG with embedded icon
-- Lean 4: [official Lean logo](https://lean-lang.org/logos/), original white-background SVG displayed alone without a duplicate label. [Trademark policy](https://lean-lang.org/trademark-policy/).
+- Lean 4: [official site stacked favicon](https://lean-lang.org/static/favicon-light.ico), displayed at its original proportions as an embedded PNG extracted from the ICO. The separate badge label identifies the language version. [Lean brand](https://lean-lang.org/logos/).
 - HTML5: SVG with embedded icon
 - CSS3: SVG with embedded icon
 - Blender: SVG with embedded icon
@@ -22,7 +22,7 @@
 - Hugging Face: SVG with embedded icon
 - llama.cpp: [official standalone dark-background icon](https://github.com/ggml-org/llama-brand/blob/master/logo/svg/icon/icon-dark.svg), GGML Org, [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/). Original artwork scaled into a descriptive badge.
 - Rust: SVG with embedded icon
-- Java: [Duke, the official Java mascot](https://dev.java/duke/), [Hips.svg](https://github.com/openjdk/duke/blob/master/vector/Hips.svg) from OpenJDK. Original vector with blank page margins trimmed. BSD-licensed mascot; see [Oracle guidelines](https://www.oracle.com/a/ocom/docs/java-licensing-logo-guidelines-1908204.pdf) and [Duke license](DUKE-LICENSE.txt). The official coffee-cup trademark is not substituted with a generic imitation.
+- Java: recognizable coffee-cup artwork from [Devicon](https://github.com/devicons/devicon/blob/master/icons/java/java-original.svg), original community SVG; it is used to identify the language, not to claim Oracle endorsement or an official affiliation logo. [Oracle Java guidelines](https://www.oracle.com/a/ocom/docs/java-licensing-logo-guidelines-1908204.pdf).
 - Kotlin: SVG with embedded icon
 - Dart: SVG with embedded icon
 - Bash: SVG with embedded icon
@@ -41,5 +41,5 @@
 
 - Codex: original blue/purple cloud and terminal glyph product PNG (https://cdn.oaistatic.com/assets/codex-app-ga-logo.dfddfb85d7.png), exact SHA-256 8E82B26C98A10E45798CE48124515720657F7735FB8D0853B3F087EAA8A6B74E, embedded unchanged rather than recreated as vector. This is a descriptive badge linking to the official product, not an official OpenAI partnership badge. Prior official lockup files are retained but are not displayed.
 
-- Android: [official robot icon](https://developer.android.com/static/images/brand/android-head_flat.svg), [brand guidelines](https://developer.android.com/distribute/marketing-tools/brand-guidelines). Android is a trademark of Google LLC. The Android robot is reproduced or modified from work created and shared by Google and used according to terms described in the [Creative Commons 3.0 Attribution License](https://creativecommons.org/licenses/by/3.0/).
-- Windows 10: plain text badge; no manufacturer logo or endorsement claimed.
+- Android: [classic full-body Android robot](https://commons.wikimedia.org/wiki/File:Android_robot.svg), published from Google brand artwork; [brand guidelines](https://developer.android.com/distribute/marketing-tools/brand-guidelines). Android is a trademark of Google LLC. The Android robot is reproduced or modified from work created and shared by Google and used according to terms described in the [Creative Commons 3.0 Attribution License](https://creativecommons.org/licenses/by/3.0/).
+- Windows 10: [historical four-pane Windows 10 symbol](https://commons.wikimedia.org/wiki/File:Windows_10_Simple_Logo.svg), vector version of Microsoft artwork, used for identification and not endorsement.
