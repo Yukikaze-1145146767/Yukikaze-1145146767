@@ -31,22 +31,30 @@
 - 形式化验证、数论与数学实验
 - 实时渲染、GPU 计算与 3D 工具
 
-**语言与工具：** C++ · Python · Rust · Lean 4 · TypeScript / JavaScript · WebGL · Git · Linux
+## 编程语言
 
-## 技术栈
+C++ · Python · Rust · Lean 4 · TypeScript / JavaScript
 
 [![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
 [![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)](https://isocpp.org/)
 [![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)](https://developer.mozilla.org/docs/Web/JavaScript)
 [![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
-[![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)](https://developer.mozilla.org/docs/Web/HTML)
-[![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css&logoColor=white)](https://developer.mozilla.org/docs/Web/CSS)
 [![SQL](https://img.shields.io/badge/SQL-003B57?style=for-the-badge&logo=sqlite&logoColor=white)](https://en.wikipedia.org/wiki/SQL)
 [![Lean 4](https://img.shields.io/badge/Lean_4-0D47A1?style=for-the-badge&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADwAAAAXCAYAAABXlyyHAAABgklEQVR42mP4//8/BxA7MZAAgOrtgLiNRBzFQAUANGcSpQbwAnEDiXoYgZiZBMwCxK+p4Fnd/xAgSlcPk2mPARBzUmjGW6iH/w8FDwsA8TkK9INSlRXMs0DqxFDwcB4F+jdAaZiHk4HYdFB7GEp7kKn/ELKH0dmD2cOvyNCrAcSsWDzMT7KnB8DDikBcSmphhStWgVwfIK4YtB6Gso+TWFjZ40vGQKF9oOpvMHtYnQR9t9D4/3GouzloPUyivglEetgbiD0HrYeB/ANAXE8AH8Zizn88dtyhmYehLSdisSkWDy8gwo5ZpHiYqKpqAGMYZK8UHvWyQMxNhoeVgHjRoMzDQLGneNS/ICsGIWqWgvw1GD0ciEe9L7kexqtuoEtpoPgPLGJzyc6jqPX3kcHo4Q1YxK5Q6mGo2jODsh5GHsUAsk1w5j8yOgwY6geJh1chsf9RVO1g1/N90LW0gPKOxIytkelhQyDOGmwevg/ED2jhYRR9g8jD0cSMbFIyngXqYAAAMOvnWJEKyQQAAAAASUVORK5CYII=)](https://lean-lang.org/)
+
+## 技术栈与工具
+
+WebGL · Git · Linux
+
+[![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)](https://developer.mozilla.org/docs/Web/HTML)
+[![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css&logoColor=white)](https://developer.mozilla.org/docs/Web/CSS)
 [![Blender](https://img.shields.io/badge/Blender-E87D0D?style=for-the-badge&logo=blender&logoColor=white)](https://www.blender.org/)
 [![WebGL](https://img.shields.io/badge/WebGL-990000?style=for-the-badge&logo=webgl&logoColor=white)](https://www.khronos.org/webgl/)
+[![Codex](https://img.shields.io/badge/Codex-181818?style=for-the-badge)](https://github.com/openai/codex)
+[![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)](https://git-scm.com/)
+[![Arch Linux](https://img.shields.io/badge/Arch_Linux-1793D1?style=for-the-badge&logo=archlinux&logoColor=white)](https://archlinux.org/)
 
-## AI 工具
+### AI 工具
 
 [![DeepSeek](https://img.shields.io/badge/DeepSeek-5786FE?style=for-the-badge&logo=deepseek&logoColor=white)](https://www.deepseek.com/)
 [![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white)](https://claude.ai/)
