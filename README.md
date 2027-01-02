@@ -1,5 +1,7 @@
 # Yukikaze
 
+**English** | [简体中文](https://github.com/Yukikaze-1145146767/Yukikaze-1145146767/blob/main/README.zh-CN.md)
+
 ![Profile views](https://komarev.com/ghpvc/?username=Yukikaze-1145146767&label=Profile%20views&color=e07b39&style=for-the-badge)
 
 **Systems engineering · Machine learning · Formal methods**
@@ -54,8 +56,4 @@ I value small, understandable implementations, reproducible measurements, and re
 [![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)](https://huggingface.co/)
 [![llama.cpp](https://img.shields.io/badge/llama.cpp-333333?style=for-the-badge)](https://github.com/ggerganov/llama.cpp)
 
-## 中文
-
-我关注算法、机器学习系统、底层性能优化、形式化数学和计算机图形学。比起堆叠功能，我更在意代码是否可以理解、性能是否可以复现、结论是否经得起验证。
-
-欢迎通过相应项目的 Issue 交流技术问题、提交复现和改进建议。
+Technical discussions, reproducible reports and improvements are welcome via the relevant project's Issues.
