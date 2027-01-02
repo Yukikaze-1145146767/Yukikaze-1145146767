@@ -89,4 +89,4 @@
 
 欢迎通过相应项目的 Issue 交流技术问题、提交复现和改进建议。
 
-<sub>Android™ is a trademark of Google LLC. The Android robot is reproduced or modified from work created and shared by Google and used according to terms described in the [Creative Commons 3.0 Attribution License](https://creativecommons.org/licenses/by/3.0/). [徽标来源](assets/badges/README.md).</sub>
+<sub>[图标来源](assets/badges/README.md)</sub>

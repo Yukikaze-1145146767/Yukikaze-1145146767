@@ -89,4 +89,4 @@ I value small, understandable implementations, reproducible measurements, and re
 
 Technical discussions, reproducible reports and improvements are welcome via the relevant project's Issues.
 
-<sub>Android™ is a trademark of Google LLC. The Android robot is reproduced or modified from work created and shared by Google and used according to terms described in the [Creative Commons 3.0 Attribution License](https://creativecommons.org/licenses/by/3.0/). [Badge artwork sources](assets/badges/README.md).</sub>
+<sub>[Icon credits](assets/badges/README.md)</sub>
