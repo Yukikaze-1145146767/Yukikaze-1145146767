@@ -23,6 +23,23 @@ I value small, understandable implementations, reproducible measurements, and re
 | **[Carmichael Totient Research](https://github.com/Yukikaze-1145146767/carmichael-totient-lean-research)** | Lean 4 formalization of auxiliary theorems, equivalent reductions and inverse totient enumeration. Research in progress; the conjecture remains open. |
 | **[Web 3D Viewer](https://github.com/Yukikaze-1145146767/web-3d-viewer)** | Single-file Three.js / WebGL viewer for OBJ models, materials and textures. [Live demo](https://yukikaze-1145146767.github.io/web-3d-viewer/) |
 
+## Open source contributions
+
+Selected upstream fixes and reproducible bug reports. Pull requests are marked by their actual merge status.
+
+| Upstream | Contribution |
+| :--- | :--- |
+| **[Hanzo Python SDK](https://github.com/hanzoai/python-sdk)** | Fixed UTF-8 decoding across SSE chunk boundaries ([merged #63](https://github.com/hanzoai/python-sdk/pull/63), [issue #62](https://github.com/hanzoai/python-sdk/issues/62)). |
+| **[Forest](https://github.com/mikamikasuki/forest)** | Corrected workflow input bindings, retention and replacement behavior ([merged #579](https://github.com/mikamikasuki/forest/pull/579), [#581](https://github.com/mikamikasuki/forest/pull/581), [#585](https://github.com/mikamikasuki/forest/pull/585), [#588](https://github.com/mikamikasuki/forest/pull/588)). |
+| **[NetBox MCP Server](https://github.com/netboxlabs/netbox-mcp-server)** | Rejected unsupported URL schemes ([merged #238](https://github.com/netboxlabs/netbox-mcp-server/pull/238)). |
+| **[Ailed Chess](https://github.com/chrnx-dev/ailed-chess)** | Corrected king-zone attacker counting and validated model output shape ([merged #2](https://github.com/chrnx-dev/ailed-chess/pull/2), [#3](https://github.com/chrnx-dev/ailed-chess/pull/3)). |
+| **[BoTTube](https://github.com/Scottcjn/bottube)** | Preserved HTTP status for unstructured SDK errors and keyboard focus during search ([merged #2391](https://github.com/Scottcjn/bottube/pull/2391), [#2392](https://github.com/Scottcjn/bottube/pull/2392)). |
+| **[Humanoit](https://github.com/azakhary/humanoit)** | MCP listener bind errors, WebSocket heartbeat and interrupted pairing recovery (submitted [#293](https://github.com/azakhary/humanoit/pull/293), [#294](https://github.com/azakhary/humanoit/pull/294), [#295](https://github.com/azakhary/humanoit/pull/295)). |
+| **[MemCommitMonitor](https://github.com/AriesOxO/MemCommitMonitor)** | Reproduced first-start crashes, refresh failures, commit accounting, and update-check errors (issues [#1](https://github.com/AriesOxO/MemCommitMonitor/issues/1), [#2](https://github.com/AriesOxO/MemCommitMonitor/issues/2), [#3](https://github.com/AriesOxO/MemCommitMonitor/issues/3), [#4](https://github.com/AriesOxO/MemCommitMonitor/issues/4)). |
+| **[OpenAI Codex](https://github.com/openai/codex)** | Reported a Windows desktop conversation-rendering bug ([issue #69326](https://github.com/openai/codex/issues/69326)). |
+
+[All public pull requests](https://github.com/pulls?q=is%3Apr+author%3AYukikaze-1145146767+is%3Apublic) · [All public issues](https://github.com/issues?q=is%3Aissue+author%3AYukikaze-1145146767+is%3Apublic)
+
 ## Research interests
 
 - Efficient neural architectures, recurrent computation and training/inference systems

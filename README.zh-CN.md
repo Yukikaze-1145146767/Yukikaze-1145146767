@@ -23,6 +23,23 @@
 | **[Carmichael 欧拉函数猜想研究](https://github.com/Yukikaze-1145146767/carmichael-totient-lean-research)** | 使用 Lean 4 形式化辅助定理、等价归约和逆欧拉函数枚举。研究仍在进行，猜想尚未解决。 |
 | **[Web 3D Viewer](https://github.com/Yukikaze-1145146767/web-3d-viewer)** | 基于 Three.js / WebGL 的单文件 OBJ 模型、材质和贴图查看器。 [在线演示](https://yukikaze-1145146767.github.io/web-3d-viewer/) |
 
+## 开源贡献
+
+部分上游修复与可复现的问题报告，PR 按实际合并状态标注。
+
+| 上游项目 | 贡献 |
+| :--- | :--- |
+| **[Hanzo Python SDK](https://github.com/hanzoai/python-sdk)** | 修复 SSE 分块传输中的 UTF-8 解码问题（[已合并 #63](https://github.com/hanzoai/python-sdk/pull/63)，[Issue #62](https://github.com/hanzoai/python-sdk/issues/62)）。 |
+| **[Forest](https://github.com/mikamikasuki/forest)** | 修复工作流输入文件绑定、保留策略及替换行为（[已合并 #579](https://github.com/mikamikasuki/forest/pull/579)、[#581](https://github.com/mikamikasuki/forest/pull/581)、[#585](https://github.com/mikamikasuki/forest/pull/585)、[#588](https://github.com/mikamikasuki/forest/pull/588)）。 |
+| **[NetBox MCP Server](https://github.com/netboxlabs/netbox-mcp-server)** | 拒绝不受支持的 URL 协议（[已合并 #238](https://github.com/netboxlabs/netbox-mcp-server/pull/238)）。 |
+| **[Ailed Chess](https://github.com/chrnx-dev/ailed-chess)** | 修复棋王区域攻击者计数及模型输出形状校验（[已合并 #2](https://github.com/chrnx-dev/ailed-chess/pull/2)、[#3](https://github.com/chrnx-dev/ailed-chess/pull/3)）。 |
+| **[BoTTube](https://github.com/Scottcjn/bottube)** | 修复 SDK 非结构化错误的 HTTP 状态保留及搜索键盘焦点（[已合并 #2391](https://github.com/Scottcjn/bottube/pull/2391)、[#2392](https://github.com/Scottcjn/bottube/pull/2392)）。 |
+| **[Humanoit](https://github.com/azakhary/humanoit)** | MCP 端口绑定错误、WebSocket 心跳与断线配对恢复（已提交 [#293](https://github.com/azakhary/humanoit/pull/293)、[#294](https://github.com/azakhary/humanoit/pull/294)、[#295](https://github.com/azakhary/humanoit/pull/295)）。 |
+| **[MemCommitMonitor](https://github.com/AriesOxO/MemCommitMonitor)** | 复现首次启动崩溃、刷新失效、提交内存计量及更新检查问题（Issue [#1](https://github.com/AriesOxO/MemCommitMonitor/issues/1)、[#2](https://github.com/AriesOxO/MemCommitMonitor/issues/2)、[#3](https://github.com/AriesOxO/MemCommitMonitor/issues/3)、[#4](https://github.com/AriesOxO/MemCommitMonitor/issues/4)）。 |
+| **[OpenAI Codex](https://github.com/openai/codex)** | 报告 Windows 桌面聊天界面渲染问题（[Issue #69326](https://github.com/openai/codex/issues/69326)）。 |
+
+[全部公开 PR](https://github.com/pulls?q=is%3Apr+author%3AYukikaze-1145146767+is%3Apublic) · [全部公开 Issue](https://github.com/issues?q=is%3Aissue+author%3AYukikaze-1145146767+is%3Apublic)
+
 ## 研究方向
 
 - 高效神经网络架构、循环计算与训练／推理系统
