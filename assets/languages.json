@@ -1,0 +1,86 @@
+{
+  "snapshot": "2027-01-02",
+  "scope": "public non-fork repositories, GitHub Linguist bytes; only verified web-3d-viewer style block bodies reclassified, no excluded Lean repositories; other embedded languages unchanged",
+  "repos": {
+    "carmichael-totient-lean-research": {
+      "Lean": 556077,
+      "Python": 85387,
+      "JavaScript": 24154,
+      "C++": 10264
+    },
+    "naval-design": {
+      "C++": 140447,
+      "QML": 64312,
+      "PowerShell": 3467,
+      "CMake": 3051,
+      "Shell": 1557
+    },
+    "rxn": {
+      "C++": 137980,
+      "Shell": 18521,
+      "C": 8206,
+      "PowerShell": 1821,
+      "CMake": 1586
+    },
+    "web-3d-viewer": {
+      "HTML": 59906,
+      "JavaScript": 20769
+    },
+    "Yukikaze-1145146767": {}
+  },
+  "reclassification": {
+    "repo": "web-3d-viewer",
+    "path": "src/viewer.html",
+    "blob_sha": "8ba1281d7a0dda7b8782eda2d636d4067a8137bf",
+    "html_before": 59906,
+    "css_bytes": 7889,
+    "html_after": 52017
+  },
+  "total_bytes": 1137505,
+  "languages": {
+    "Lean": {
+      "bytes": 556077,
+      "percent": 48.8857
+    },
+    "C++": {
+      "bytes": 288691,
+      "percent": 25.3793
+    },
+    "Python": {
+      "bytes": 85387,
+      "percent": 7.5065
+    },
+    "QML": {
+      "bytes": 64312,
+      "percent": 5.6538
+    },
+    "HTML": {
+      "bytes": 52017,
+      "percent": 4.5729
+    },
+    "JavaScript": {
+      "bytes": 44923,
+      "percent": 3.9493
+    },
+    "Shell": {
+      "bytes": 20078,
+      "percent": 1.7651
+    },
+    "C": {
+      "bytes": 8206,
+      "percent": 0.7214
+    },
+    "CSS": {
+      "bytes": 7889,
+      "percent": 0.6935
+    },
+    "PowerShell": {
+      "bytes": 5288,
+      "percent": 0.4649
+    },
+    "CMake": {
+      "bytes": 4637,
+      "percent": 0.4076
+    }
+  }
+}

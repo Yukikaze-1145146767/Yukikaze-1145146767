@@ -12,7 +12,7 @@
 
 <p align="left">
   <img height="165" src="https://github-stats-extended.vercel.app/api?username=Yukikaze-1145146767&show_icons=true&count_private=true&cache_seconds=14400&hide_border=true&bg_color=1b1b1b&title_color=e07b39&icon_color=e07b39&text_color=d6d6d6&border_color=2c2c2c" alt="GitHub Stats" />
-  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Yukikaze-1145146767&layout=compact&langs_count=8&cache_seconds=14400&v=2&hide_border=true&bg_color=1b1b1b&title_color=e07b39&icon_color=e07b39&text_color=d6d6d6&border_color=2c2c2c" alt="Top Languages" />
+  <a href="https://github.com/Yukikaze-1145146767/Yukikaze-1145146767/blob/main/assets/languages.json"><img height="165" src="https://raw.githubusercontent.com/Yukikaze-1145146767/Yukikaze-1145146767/main/assets/languages.svg" alt="Language breakdown with separately counted CSS" /></a>
 </p>
 
 ## 代表项目
